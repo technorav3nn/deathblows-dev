@@ -1,8 +1,13 @@
 export default defineAppConfig({
 	ui: {
 		colors: {
-			primary: "green",
-			neutral: "zinc",
+			primary: "ct-mauve",
+			secondary: "ct-blue",
+			success: "ct-green",
+			info: "ct-sapphire",
+			warning: "ct-yellow",
+			error: "ct-red",
+			neutral: "ct-neutral",
 		},
 	},
 });
