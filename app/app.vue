@@ -41,6 +41,18 @@ const links = [
 
 <template>
 	<UApp>
-		<UContainer>hi</UContainer>
+		<UContainer class="pt-4">
+			<div class="flex justify-between flex-row items-center border-b border-default">
+				<div class="flex flex-row gap-3 items-center py-2">
+					<img src="/pfp.png" width="50" height="50" class="size-8 rounded-full" />
+					<div class="text-base items-center">death's cute website :3</div>
+				</div>
+				<div class="flex flex-row gap-3 items-center">
+					<a class="text-base aria-[current='page']:text-primary" href="/">home</a>
+					<a class="text-base" href="/blog">blog</a>
+				</div>
+			</div>
+			meow
+		</UContainer>
 	</UApp>
 </template>

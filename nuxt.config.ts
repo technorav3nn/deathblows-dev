@@ -15,7 +15,7 @@ export default defineNuxtConfig({
 	},
 	ui: {
 		theme: {
-			colors: ["ct-mauve", "ct-blue", "ct-green", "ct-sapphire", "ct-yellow", "ct-red", "ct-neutral"],
+			colors: ["ct-primary", "ct-mauve", "ct-blue", "ct-green", "ct-sapphire", "ct-yellow", "ct-red", "ct-neutral"],
 		},
 	},
 	routeRules: {

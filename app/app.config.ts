@@ -1,7 +1,7 @@
 export default defineAppConfig({
 	ui: {
 		colors: {
-			primary: "ct-mauve",
+			primary: "ct-primary",
 			secondary: "ct-blue",
 			success: "ct-green",
 			info: "ct-sapphire",
