@@ -1,5 +1,5 @@
 {
-	"name": "@death_blows/deathblows-dev",
+	"name": "deathblows-dev",
 	"private": true,
 	"type": "module",
 	"scripts": {
@@ -10,9 +10,20 @@
 	},
 	"dependencies": {
 		"@nuxt/content": "^3.16.1",
+		"@nuxt/ui": "^4.13.1",
 		"nuxt": "^4.7.1",
 		"vue": "^3.5.43",
-		"vue-router": "^5.3.1"
+		"vue-router": "^5.3.1",
+		"@iconify-json/lucide": "^1.2.161",
+		"@iconify-json/simple-icons": "^1.2.104",
+		"tailwindcss": "^4.3.5"
 	},
-	"packageManager": "yarn@4.19.0"
+	"packageManager": "yarn@4.19.0",
+	"devDependencies": {
+		"@nuxt/eslint": "^1.17.0",
+		"eslint": "^10.16.0",
+		"eslint-plugin-better-tailwindcss": "^4.11.0",
+		"typescript": "^6.0.3",
+		"vue-tsc": "^3.3.14"
+	}
 }
