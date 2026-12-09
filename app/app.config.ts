@@ -2,12 +2,30 @@ export default defineAppConfig({
 	ui: {
 		colors: {
 			primary: "ct-primary",
-			secondary: "ct-blue",
-			success: "ct-green",
-			info: "ct-sapphire",
-			warning: "ct-yellow",
-			error: "ct-red",
+			secondary: "ctp-blue",
+			success: "ctp-green",
+			info: "ctp-sapphire",
+			warning: "ctp-yellow",
+			error: "ctp-red",
 			neutral: "ct-neutral",
+		},
+		button: {
+			defaultVariants: {
+				size: "sm",
+			},
+			slots: {
+				base: "py-0.5 transition-none",
+			},
+			variants: {
+				size: {
+					sm: {
+						base: "text-sm py-0.5 ",
+					},
+					md: {
+						base: "text-md py-0.5 ",
+					},
+				},
+			},
 		},
 	},
 });

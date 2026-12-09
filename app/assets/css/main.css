@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "@catppuccin/tailwindcss/mocha.css";
+@import "@catppuccin/tailwindcss/mocha.css" theme(static);
 @import "@nuxt/ui";
 
 @theme static {
@@ -11,6 +11,7 @@
 	--text-lg: 1.4rem;
 	--text-xl: 1.8rem;
 	--text-sm: 1.08rem;
+	--text-xs: 1.02rem;
 
 	--color-ct-neutral-50: var(--color-ctp-text);
 	--color-ct-neutral-100: var(--color-ctp-subtext1);
@@ -39,6 +40,7 @@
 
 :root,
 .dark {
+	--ui-radius: 0px;
 	--ui-container: 40rem;
 	--ui-bg: var(--color-ctp-base);
 	--ui-bg-muted: var(--color-ctp-mantle);

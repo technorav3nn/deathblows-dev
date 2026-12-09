@@ -9,6 +9,7 @@ useHead({
 </script>
 
 <template>
+	<Oneko skin="lavender" :follow-distance="55" :bubble-enabled="false" :speed="12" @state-change="console.log" />
 	<UApp class="">
 		<div class="bg-neutral-950/20">
 			<div class="paw-bg-top">

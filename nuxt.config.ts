@@ -9,6 +9,11 @@ export default defineNuxtConfig({
 			},
 		},
 	},
+	runtimeConfig: {
+		public: {
+			discordId: "304043360963002370",
+		},
+	},
 	css: ["~/assets/css/main.css"],
 	colorMode: {
 		preference: "dark",
@@ -16,7 +21,7 @@ export default defineNuxtConfig({
 	},
 	ui: {
 		theme: {
-			colors: ["ct-primary", "ct-mauve", "ct-blue", "ct-green", "ct-sapphire", "ct-yellow", "ct-red", "ct-neutral"],
+			colors: ["primary", "secondary", "success", "info", "warning", "error", "red", "yellow", "pink"],
 		},
 	},
 	routeRules: {

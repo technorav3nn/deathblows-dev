@@ -17,6 +17,7 @@
 		"nuxt": "^4.7.1",
 		"tailwindcss": "^4.3.5",
 		"vue": "^3.5.43",
+		"vue-lanyard": "^0.1.2",
 		"vue-router": "^5.3.1"
 	},
 	"packageManager": "yarn@4.19.0",
