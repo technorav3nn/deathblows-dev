@@ -6,53 +6,54 @@ useHead({
 		lang: "en",
 	},
 });
-
-const title = "Nuxt Starter Template";
-const description =
-	"A clean slate for your next Nuxt app. Everything you need to start, nothing you'll delete. Nuxt UI, Tailwind CSS, TypeScript and ESLint, configured and ready to go.";
-
-useSeoMeta({
-	title,
-	description,
-	ogTitle: title,
-	ogDescription: description,
-	ogImage: "https://ui.nuxt.com/assets/templates/nuxt/starter-light.png",
-	twitterCard: "summary_large_image",
-});
-
-const links = [
-	{
-		label: "Docs",
-		to: "https://ui.nuxt.com/docs/getting-started",
-		target: "_blank" as const,
-	},
-	{
-		label: "Components",
-		to: "https://ui.nuxt.com/docs/components",
-		target: "_blank" as const,
-	},
-	{
-		label: "Templates",
-		to: "https://ui.nuxt.com/templates",
-		target: "_blank" as const,
-	},
-];
 </script>
 
 <template>
-	<UApp>
-		<UContainer class="pt-4">
-			<div class="flex justify-between flex-row items-center border-b border-default">
-				<div class="flex flex-row gap-3 items-center py-2">
-					<img src="/pfp.png" width="50" height="50" class="size-8 rounded-full" />
-					<div class="text-base items-center">death's cute website :3</div>
-				</div>
-				<div class="flex flex-row gap-3 items-center">
-					<a class="text-base aria-[current='page']:text-primary" href="/">home</a>
-					<a class="text-base" href="/blog">blog</a>
-				</div>
+	<UApp class="">
+		<div class="bg-neutral-950/20">
+			<div class="paw-bg-top">
+				<div class="paw-bg-inner absolute"></div>
 			</div>
-			meow
-		</UContainer>
+			<UContainer
+				class="relative z-999 bg-neutral-900 flex flex-col border-default border-r border-l max-w-[38rem] px-0! min-h-screen"
+			>
+				<UMain class="relative mt-2 min-h-auto! w-full">
+					<Header class="border-b border-default px-2" />
+					<div class="w-full max-w-(--ui-container) mx-auto px-2 mt-1">
+						<NuxtPage />
+					</div>
+				</UMain>
+			</UContainer>
+		</div>
 	</UApp>
 </template>
+
+<style scoped>
+@keyframes move-bg {
+	0% {
+		mask-position: 0 0;
+	}
+	100% {
+		mask-position: 64px 64px;
+	}
+}
+.paw-bg-top {
+	mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.8));
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	overflow: hidden;
+	z-index: 50;
+	opacity: 9.5%;
+}
+.paw-bg-inner {
+	position: absolute;
+	inset: -50%;
+	transform: rotate(-10deg);
+	mask-repeat: repeat;
+	mask-size: 64px 64px;
+	mask-image: url("/paw-print.svg");
+	background-color: var(--ui-color-primary-950);
+	animation: move-bg 8s infinite linear;
+}
+</style>
