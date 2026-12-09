@@ -5,6 +5,29 @@ export default defineAppConfig({
 			copyCheck: "i-pixel-check",
 		},
 		prose: {
+			h1: {
+				slots: {
+					base: "mb-0! text-xl",
+				},
+			},
+			h2: {
+				slots: {
+					base: "mb-0! text-xl",
+				},
+			},
+			h3: {
+				slots: {
+					base: "mb-0! text-xl",
+				},
+			},
+			h4: {
+				slots: {
+					base: "mb-0! text-lg",
+				},
+			},
+			p: {
+				base: "my-3 leading-7", // Default is usually my-5
+			},
 			pre: {
 				slots: {
 					// Adjust font size (e.g., text-xs, text-base) and padding

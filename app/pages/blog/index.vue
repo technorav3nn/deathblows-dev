@@ -24,7 +24,7 @@ prerenderRoutes(posts.value.map((post) => post.path));
 			<UButton size="xs" variant="soft" to="/rss.xml" icon="pixel-rss">rss feed</UButton>
 		</span>
 	</p>
-	<UBlogPosts orientation="vertical" class="mt-2">
+	<UBlogPosts orientation="vertical" class="mt-2" :ui="{ base: 'gap-1!' }">
 		<BlogPost v-for="post in posts" :key="post.id" :post="post" />
 	</UBlogPosts>
 </template>
