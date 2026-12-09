@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { chip } from "#build/ui";
-import useLanyard from "vue-lanyard";
+import { useLanyard } from "vue-lanyard";
 
 type ChipColors = keyof (typeof chip)["variants"]["color"];
 

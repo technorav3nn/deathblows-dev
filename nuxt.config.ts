@@ -9,6 +9,7 @@ export default defineNuxtConfig({
 			},
 		},
 	},
+	nitro: {},
 	runtimeConfig: {
 		public: {
 			discordId: "304043360963002370",
