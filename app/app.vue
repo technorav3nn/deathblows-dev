@@ -17,6 +17,10 @@ useHead({
 			<UContainer
 				class="relative z-999 bg-neutral-900 flex flex-col border-default border-r border-l max-w-[38rem] px-0! min-h-screen"
 			>
+				<!-- meow :3 -->
+				<div
+					class="h-1 bg-[linear-gradient(to_right,#5bcefa_0_20%,#f5a9b8_20%_40%,#fff_40%_60%,#f5a9b8_60%_80%,#5bcefa_80%)]"
+				/>
 				<UMain class="relative mt-2 min-h-auto! w-full">
 					<Header class="border-b border-default px-2" />
 					<div class="w-full max-w-(--ui-container) mx-auto px-2 mt-1">
@@ -44,7 +48,7 @@ useHead({
 	pointer-events: none;
 	overflow: hidden;
 	z-index: 50;
-	opacity: 9.5%;
+	opacity: 8%;
 }
 .paw-bg-inner {
 	position: absolute;
@@ -53,7 +57,14 @@ useHead({
 	mask-repeat: repeat;
 	mask-size: 64px 64px;
 	mask-image: url("/paw-print.svg");
-	background-color: var(--ui-color-primary-950);
+	background-image: repeating-linear-gradient(
+		to bottom,
+		#5bcefa 0 60px,
+		#f5a9b8 60px 120px,
+		#ffffff 120px 180px,
+		#f5a9b8 180px 240px,
+		#5bcefa 240px 300px
+	);
 	animation: move-bg 8s infinite linear;
 }
 </style>
