@@ -1105,22 +1105,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@leonardssh/use-lanyard@npm:^1.0.4":
-  version: 1.0.4
-  resolution: "@leonardssh/use-lanyard@npm:1.0.4"
-  dependencies:
-    "@vueuse/core": "npm:^5.3.0"
-    vue-demi: "npm:latest"
-  peerDependencies:
-    "@vue/composition-api": ^1.0.0-rc.1
-    vue: ^2.0.0 || >=3.0.0
-  peerDependenciesMeta:
-    "@vue/composition-api":
-      optional: true
-  checksum: 10c0/fbe8664eeb75e8f6c5a9a6ce2a9f7a833366e9df4efa9e3f9e3351b55b82bfdaea4b931c042691f3919446699b66544bd595bae84b9d3fdc34206349e97dbbf5
-  languageName: node
-  linkType: hard
-
 "@mapbox/node-pre-gyp@npm:^2.0.0":
   version: 2.0.3
   resolution: "@mapbox/node-pre-gyp@npm:2.0.3"
@@ -1267,7 +1251,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nuxt/content@npm:^3.16.1":
+"@nuxt/content@npm:^3.17.0":
   version: 3.17.0
   resolution: "@nuxt/content@npm:3.17.0"
   dependencies:
@@ -4254,16 +4238,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@vueuse/core@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@vueuse/core@npm:5.3.0"
-  dependencies:
-    "@vueuse/shared": "npm:5.3.0"
-    vue-demi: "npm:*"
-  checksum: 10c0/9816039409ed550ba9c484717e2e81e5b68a976b9e0541efb1990471eab6d5c04f562d5987a8c4cf536445ba2db5f8844211768bbbe13c6991fe515d9322686b
-  languageName: node
-  linkType: hard
-
 "@vueuse/integrations@npm:^14.4.0":
   version: 14.4.0
   resolution: "@vueuse/integrations@npm:14.4.0"
@@ -4342,15 +4316,6 @@ __metadata:
   peerDependencies:
     vue: ^3.5.0
   checksum: 10c0/c26228253864134bb6a7a43d8204a4a7234711178406c5ff9735bff4151e901c0196b55017bff0c8d1f9bdb0a466edf1d26152cac9d67aa79e98c8965d16a743
-  languageName: node
-  linkType: hard
-
-"@vueuse/shared@npm:5.3.0":
-  version: 5.3.0
-  resolution: "@vueuse/shared@npm:5.3.0"
-  dependencies:
-    vue-demi: "npm:*"
-  checksum: 10c0/f299f85697c97458a3c072f57117ad5f214c2b233ca96d967b2d52580d1291dcdb285a83178050d15319cd683e03fc81b200f343c1539c3b8e3eaa6b65668226
   languageName: node
   linkType: hard
 
@@ -4731,6 +4696,16 @@ __metadata:
   bin:
     baseline-browser-mapping: dist/cli.cjs
   checksum: 10c0/e0fa33efc4788843b1c0406676b9038e88463f63b738c26f45fa72496d626d78a6ace42727a6c9e6032497f965c3d1197b4fd80279fb44ff7089a0ca254b93e6
+  languageName: node
+  linkType: hard
+
+"better-sqlite3@npm:^13.2.0":
+  version: 13.2.0
+  resolution: "better-sqlite3@npm:13.2.0"
+  dependencies:
+    node-addon-api: "npm:^8.0.0"
+    node-gyp: "npm:latest"
+  checksum: 10c0/b1073206f9fcc73ff31300c90805a71ade2b93b5c43cc2db7117f3f3decd82c9991018f8ffbe58f57310b6b037bb4a6d0986b32e5c3b1266be71410e8fa148ad
   languageName: node
   linkType: hard
 
@@ -5351,11 +5326,11 @@ __metadata:
     "@catppuccin/tailwindcss": "npm:^1.0.0"
     "@iconify-json/lucide": "npm:^1.2.161"
     "@iconify-json/simple-icons": "npm:^1.2.104"
-    "@leonardssh/use-lanyard": "npm:^1.0.4"
-    "@nuxt/content": "npm:^3.16.1"
+    "@nuxt/content": "npm:^3.17.0"
     "@nuxt/eslint": "npm:^1.17.0"
     "@nuxt/ui": "npm:^4.13.1"
     "@vue/content-mapper": "npm:4.0.0-alpha.0"
+    better-sqlite3: "npm:^13.2.0"
     eslint: "npm:^10.16.0"
     eslint-plugin-better-tailwindcss: "npm:^4.11.0"
     nuxt: "npm:^4.7.1"
@@ -9005,6 +8980,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"node-addon-api@npm:^8.0.0":
+  version: 8.9.2
+  resolution: "node-addon-api@npm:8.9.2"
+  dependencies:
+    node-gyp: "npm:latest"
+  checksum: 10c0/5cf5231e0da22b22862e6b593982a0e390ca89d022a9ac666c83deceecf20378cb8afe47c456ac1a58a9f62ef60099c950aec05814a287fdfd751d9d154fb12d
+  languageName: node
+  linkType: hard
+
 "node-emoji@npm:^2.1.3":
   version: 2.2.0
   resolution: "node-emoji@npm:2.2.0"
@@ -12387,7 +12371,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vue-demi@npm:*, vue-demi@npm:>=0.14.8, vue-demi@npm:latest":
+"vue-demi@npm:>=0.14.8":
   version: 0.14.10
   resolution: "vue-demi@npm:0.14.10"
   peerDependencies:

@@ -11,9 +11,10 @@
 	"dependencies": {
 		"@iconify-json/lucide": "^1.2.161",
 		"@iconify-json/simple-icons": "^1.2.104",
-		"@nuxt/content": "^3.16.1",
+		"@nuxt/content": "^3.17.0",
 		"@nuxt/ui": "^4.13.1",
 		"@vue/content-mapper": "4.0.0-alpha.0",
+		"better-sqlite3": "^13.2.0",
 		"nuxt": "^4.7.1",
 		"tailwindcss": "^4.3.5",
 		"vue": "^3.5.43",

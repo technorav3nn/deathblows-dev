@@ -1,9 +1,4 @@
-<!--
-  Oneko for Vue 3 and Nuxt: https://oneko.dhrv.pw/docs#frameworks
-  Takes the same options as the React component, e.g. <Oneko skin="calico" meow />,
-  and emits state-change. The engine loads from the hosted build in the browser,
-  so it is safe to render during SSR.
--->
+<!-- taken directly from https://oneko.dhrv.pw/docs#frameworks -->
 <script setup lang="ts">
 import { onBeforeUnmount, onMounted, shallowRef, watch, type PropType } from "vue";
 
@@ -19,7 +14,6 @@ type OnekoInstance = OnekoControls & { update(options: object): void; destroy():
 
 const ONEKO_URL = "https://oneko.dhrv.pw/oneko.js";
 
-// Booleans default to undefined, not false, so Oneko's own defaults apply.
 const props = defineProps({
 	skin: String,
 	spriteSrc: String,
@@ -88,7 +82,6 @@ const options = () => ({
 	onTreat: (detail: { affection: number }) => emit("treat", detail),
 });
 
-// Template refs get the controls: ref.value.goTo("#pricing"), ref.value.say("hi").
 defineExpose<OnekoControls>({
 	goTo: (target) => cat.value?.goTo(target) ?? Promise.resolve(false),
 	say: (text, options) => cat.value?.say(text, options),
@@ -115,6 +108,4 @@ onBeforeUnmount(() => {
 });
 </script>
 
-<template>
-	<!-- The cat mounts itself on document.body. -->
-</template>
+<template></template>

@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-	modules: ["@nuxt/eslint", "@nuxt/ui"],
+	modules: ["@nuxt/eslint", "@nuxt/ui", "@nuxt/content"],
 	devtools: { enabled: false },
 	app: {
 		head: {
@@ -13,6 +13,10 @@ export default defineNuxtConfig({
 		public: {
 			discordId: "304043360963002370",
 		},
+	},
+	experimental: {
+		typedPages: true,
+		inlineRouteRules: true,
 	},
 	css: ["~/assets/css/main.css"],
 	colorMode: {

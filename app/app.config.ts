@@ -18,6 +18,9 @@ export default defineAppConfig({
 			},
 			variants: {
 				size: {
+					xs: {
+						base: "text-xs py-0.5 ",
+					},
 					sm: {
 						base: "text-sm py-0.5 ",
 					},

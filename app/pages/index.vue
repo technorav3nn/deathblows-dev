@@ -51,7 +51,7 @@ const getAvatar = (hash: string, id: string, ext: string) => `https://cdn.discor
 			<ul class="list-disc pl-5 *:text-sm">
 				<li>my fav color is purple</li>
 				<li>my fav type of music to listen is hardcore, crust, powerviolence and shoegaze</li>
-				<li>nge is my favorite anime</li>
+				<li>evangelion is my favorite anime</li>
 				<li>my first programming language, and my most hated, was python! fuck python!</li>
 				<li>
 					im
@@ -63,7 +63,7 @@ const getAvatar = (hash: string, id: string, ext: string) => `https://cdn.discor
 					<span
 						class="bg-[linear-gradient(to_right,#5bcefa_0_20%,#f5a9b8_20%_40%,#fff_40%_60%,#f5a9b8_60%_80%,#5bcefa_80%)] bg-clip-text text-transparent"
 					>
-						trans
+						transgender
 					</span>
 				</li>
 			</ul>
