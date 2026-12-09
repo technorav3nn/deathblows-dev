@@ -1,5 +1,24 @@
 export default defineAppConfig({
 	ui: {
+		icons: {
+			copy: "i-pixel-clipboard",
+			copyCheck: "i-pixel-check",
+		},
+		prose: {
+			pre: {
+				slots: {
+					// Adjust font size (e.g., text-xs, text-base) and padding
+					base: "text-[0.8rem] px-3 py-2 max-h-96",
+					// Optional: scale header and filename to match
+					header: "px-3 py-2",
+					filename: "text-xs/5",
+					copy: "absolute top-[5px] end-[5px] lg:opacity-0 lg:group-hover:opacity-100 lg:focus-visible:opacity-100 transition",
+				},
+			},
+			code: {
+				base: "text-[0.8rem] py-0 px-1 leading-normal",
+			},
+		},
 		colors: {
 			primary: "ct-primary",
 			secondary: "ctp-blue",

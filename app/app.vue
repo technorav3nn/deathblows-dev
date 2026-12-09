@@ -11,7 +11,7 @@ useHead({
 <template>
 	<Oneko skin="lavender" :follow-distance="55" :bubble-enabled="false" :speed="12" @state-change="console.log" />
 	<UApp class="">
-		<div class="bg-neutral-950/20">
+		<div>
 			<div class="paw-bg-top">
 				<div class="paw-bg-inner absolute"></div>
 			</div>
@@ -49,7 +49,7 @@ useHead({
 	pointer-events: none;
 	overflow: hidden;
 	z-index: 50;
-	opacity: 8%;
+	opacity: 6.7%;
 }
 .paw-bg-inner {
 	position: absolute;

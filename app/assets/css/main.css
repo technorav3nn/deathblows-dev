@@ -2,9 +2,13 @@
 @import "@catppuccin/tailwindcss/mocha.css" theme(static);
 @import "@nuxt/ui";
 
+body {
+	background-color: color-mix(in srgb, var(--ui-color-neutral-950) 20%, var(--ui-bg));
+}
+
 @theme static {
 	--font-sans: "VT323", sans-serif;
-	--font-mono: "JetBrains Mono", monospace;
+	--font-mono: "Fira Mono", monospace;
 	--font-barcode: "Libre Barcode 39 Extended Text";
 
 	--text-base: 1.2rem;
