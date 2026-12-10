@@ -51,7 +51,7 @@ const getAvatar = (hash: string, id: string, ext: string) => `https://cdn.discor
 			<ul class="list-disc pl-5 *:text-sm">
 				<li>my fav color is purple</li>
 				<li>my fav type of music to listen is hardcore, crust, powerviolence and shoegaze</li>
-				<li>evangelion is my favorite anime</li>
+				<li>evangelion is my favorite anime. gunsmith cats ova and you're under arrest are 2nd and 3rd!</li>
 				<li>my first programming language, and my most hated, was python! fuck python!</li>
 				<li>
 					im

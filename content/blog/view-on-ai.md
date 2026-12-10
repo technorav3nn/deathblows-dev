@@ -20,10 +20,10 @@ until i got a free sub of claude from a friend of mine. i had never used claude 
 
 this really made me realize that, avoiding the ai revolution is just impossible, its futile. we're all going to die in a cyberpunk dystopia world, i can predict it. but with these models, its possible to increase productivity like never before 
 
-#### the vibe slop dillema
-when i've scrolled on twitter i have seen three rust rewrites for discord, not including discords own rewrite. people slop together a crap app that a human has never touched, only an AI, to fix a nonexistant issue. i call it the "vibe slop dillema", where people use AI to make something that already exists (discord phoenix).
+#### slop
+the issue with AI also stems from the fact that ppl use it to generate literal slop. like i see so many websites with the same AI design (fingernail cards, eyebrow text, status badges with animations, overuse of gradients I COULD GO ON),,, and its annoying... if you have a powerful tool, use it at its best advantage, you can do more then generate slop.
 
-there is a massive gap that i have noticed, and what i take advantage: using an LLM to scaffold basic projects, boilerplate, fixing bugs, auditing, and time-consuming logic. i have been doing that for the past 2 months and noticed signifcant productivity increases. i can now focus on the more important parts of my projects, and not waste time on the boring stuff.
+also stems from the fact that ppl use it to generate useless "rust" rewrites. some dumbass rewrote rust on twitter after discord phoenix was announced... just why.
 
 #### "code is free, human time is not"
 this quote i took from [alina's writeup on AI](https://tei.pet/blog/code-is-free), and its a really good point. people think that coding is "fun" but i mean half the time it really isnt. been doing this for 6 years now, can confirm that! increasing productivity is a thing that i will take advantage of.
@@ -32,5 +32,3 @@ this quote i took from [alina's writeup on AI](https://tei.pet/blog/code-is-free
 i think local llms are the future too. i dont want to pay for a subscription to use an advanced LLM, and i dont want to be dependent on a company that is quite frankly evil. i've experiemented with inkling 2 mini and new qwen models and definitely think the future is bright on that horizon.
 
 tl;dr: AI is objectively bad, but it is something that we have to accept and use to our advantage. especially people like me, i want to get a job, so learning how to use these tools is a must too.
-
-**fuck sam altman**
