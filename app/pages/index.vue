@@ -35,22 +35,24 @@ const getAvatar = (hash: string, id: string, ext: string) => `https://cdn.discor
 	<div class="space-y-4">
 		<section>
 			<p class="text-sm text-muted">18 - any pronouns</p>
-			<p class="text-base">hai :3, my name is death, and mainly death_blows online</p>
-			<p class="text-base">this is my (new) cute website</p>
+			<p class="text-base">hi :3, my name is death, and mainly death_blows online</p>
 		</section>
 		<section>
 			<p class="text-base">i love working on websites, discord bots, desktop apps, and libraries</p>
-			<p class="text-base">im always interesting in learning more. right now im trying out C++! (kill me now)</p>
+			<p class="text-base">im always interesting in learning more. right now im trying out C++!</p>
 		</section>
 		<section>
-			<p class="text-base">im class of 2030 student at umass lowell, studying comp sci</p>
+			<p class="text-base">im a uni student studying comp sci</p>
 			<p class="text-sm text-muted">(i havent chosen my concentration just yet)</p>
 		</section>
 		<section>
 			<p class="text-primary text-base">some stuff about me</p>
 			<ul class="list-disc pl-5 *:text-sm">
 				<li>my fav color is purple</li>
-				<li>my fav type of music to listen is hardcore, crust, powerviolence and shoegaze</li>
+				<li>
+					my fav type of music to listen is hardcore, crust, powerviolence and shoegaze. i also like electronic music
+					too!
+				</li>
 				<li>evangelion is my favorite anime. gunsmith cats ova and you're under arrest are 2nd and 3rd!</li>
 				<li>my first programming language, and my most hated, was python! fuck python!</li>
 				<li>
@@ -59,12 +61,13 @@ const getAvatar = (hash: string, id: string, ext: string) => `https://cdn.discor
 						class="bg-[linear-gradient(to_right,#FF218C_0_33.3%,#FFD800_33.3%_66.6%,#21B1FF_66.6%_100%)] bg-clip-text text-transparent"
 						>pansexual</span
 					>
-					and probably
+					and
 					<span
 						class="bg-[linear-gradient(to_right,#5bcefa_0_20%,#f5a9b8_20%_40%,#fff_40%_60%,#f5a9b8_60%_80%,#5bcefa_80%)] bg-clip-text text-transparent"
 					>
 						transgender
 					</span>
+					(i havent came out yet :/)
 				</li>
 			</ul>
 		</section>

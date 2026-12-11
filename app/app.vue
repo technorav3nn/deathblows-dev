@@ -19,8 +19,8 @@ useHead({
 				class="relative z-999 bg-neutral-900 flex flex-col border-default border-r border-l max-w-[38rem] px-0! min-h-screen"
 			>
 				<!-- meow :3 -->
-				<div
-					class="h-1 bg-[linear-gradient(to_right,#5bcefa_0_20%,#f5a9b8_20%_40%,#fff_40%_60%,#f5a9b8_60%_80%,#5bcefa_80%)]"
+				<div class="h-1
+				bg-[linear-gradient(to_right,#f38ba8_0_16.66%,#fab387_16.66%_33.33%,#f9e2af_33.33%_50%,#a6e3a1_50%_66.66%,#89b4fa_66.66%_83.33%,#cba6f7_83.33%)]""
 				/>
 				<UMain class="relative mt-2 min-h-auto! w-full">
 					<Header class="border-b border-default px-2" />
